@@ -36,7 +36,13 @@ I'm a **Computer Science student** and a **self-taught learner** at heart. I lov
 
 *Click the badge to view the credential:*
 
-[![AWS Academy Graduate](https://img.shields.io/badge/AWS%20Academy%20Graduate-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://raw.githubusercontent.com/IanCamilo26/IanCamilo26/refs/heads/main/Certificates/aws-certificate.jpg)
+<a href="https://raw.githubusercontent.com/IanCamilo26/IanCamilo26/refs/heads/main/Certificates/aws-certificate.jpg">
+  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-FF9900?style=flat&logo=amazon-aws&logoColor=white" width="280" height="20">
+</a>
+<br>
+<a href="https://raw.githubusercontent.com/IanCamilo26/IanCamilo26/refs/heads/main/Certificates/yo_puedo_programar-certificate.jpg">
+  <img src="https://img.shields.io/badge/DESEM%20Junior-Yo%20Puedo%20Programar-0077B5?style=flat&logo=microsoft&logoColor=white" width="280" height="20">
+</a>
 
 ---
 
